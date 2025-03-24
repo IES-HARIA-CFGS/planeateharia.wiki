@@ -1,0 +1,1 @@
+¡Hola bienvenidos yo soy alexander coordinador de la organización IES HARIA CFGS!, daré una serie de instrucciones a cumplir de forma obligatoria para el funcionamiento correcto del equipo y que todo lo que vayamos implementando se haga de manera estructural y eficiente.
