@@ -18,4 +18,27 @@ git clone git@github.com:IES-HARIA-CFGS/planeateharia.git
 
 Por así decirlo ahora vamos a dar una serie de instrucciones para que cada subida del proyecto sea exitosa y podamos realizar todo con normalidad.
 
-· Como hemos acostumbrado en otras tareas necesitamos un Fork para hacer un PR (Pull Request) pero como en este caso somos una organización  de trabajo no lo necesitaremos, asi que daré instrucciones para 
+· Para Realizar un pull request de manera correcta sigue las siguientes instrucciones.
+
+1. Clonar el repositorio localmente
+
+```git
+git clone git@github.com:IES-HARIA-CFGS/planeateharia.git
+```
+
+2. Creamos una nueva rama
+```git
+git checkout -b nueva_rama
+```
+3. Realizamos los cambios necesarios
+```git
+git add .
+```
+4. Confirmamos los cambios
+```git
+git commit -m "Cambios"
+```
+5. Push de los cambios al repositorio Remoto
+```git
+git push origin nombre-de-la-rama
+```
