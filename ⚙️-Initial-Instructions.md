@@ -42,3 +42,8 @@ git commit -m "Cambios"
 ```git
 git push origin nombre-de-la-rama
 ```
+6. A continuación debe realizar el PR(Pull request) en github.
+
+ ·Dirigete a la página Pull requests y realiza un un New Pull request.
+ ·Selecciona la rama en la que trabajaste y compárala con la rama main del proyecto.
+ ·Cuando se apruebe el PR se procederá con el merge.
